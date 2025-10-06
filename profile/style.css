@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background-color: #8394b4 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.profile-card {
+    background-color: rgb(184, 195, 204);
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 
+        8px 8px 16px #d6a5a5, 
+        -8px -8px 16px #856969;
+    overflow: hidden;
+    text-align: center;
+}
+
+
+.card-header {
+    height: 50px;
+    background: linear-gradient(135deg, #797e98 0%, #673994 100%);
+    position: relative;
+}
+
+
+.profile-img {
+    width: 120px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #c9baba;
+    position: absolute;
+    bottom: -55px;
+    left: 50%;
+    transform: translateX(-50%);
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(171, 138, 138, 0.1);
+}
+
+
+.card-body {
+    padding: 90px 50px 30px;
+    
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    padding: 0 10px;
+}
+
+
+.contact-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #152e9b 0%, #67319c 100%);
+    color: rgb(19, 16, 16);
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.contact-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgb(85, 64, 160);
+}
+
+
+.card-footer {
+    padding: 15px 0;
+    border-top: 1px solid #ad7e7e;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    
+}
+
+.social-icon {
+    font-size: 20px;
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+
+
+.social-icon:hover {
+    color: #8a8d9c;
+}
